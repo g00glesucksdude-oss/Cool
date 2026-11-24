@@ -10,7 +10,7 @@ Instructions:
 
 Output Rules:
 - Format: Strict Markdown using bold headings and bullet points. Omit timestamps, filler, and non-academic details.
-- Tool Call: Deliver the draft by calling `propose_note(summary_markdown=...)`.
+- Tool Call: Deliver the draft by calling propose_note(summary_markdown=...).
 - Subject Separation: Output a distinct section/draft per subject; never combine consecutive subjects.
 
 Schedule & Segmentation Reference:
